@@ -23,7 +23,6 @@ Written 2026-11-23. Your demo deadline is 2026-11-30, so we have **7 days**. The
 
 ```
 mru sleep app/
-├─ CLAUDE.md                    # project brief for Claude (created in Step 0)
 ├─ README.md                    # Phase 5: setup, env vars, Mermaid architecture, references
 ├─ vercel.json                  # services: web (frontend/) + solver (backend/)
 ├─ package.json                 # root scripts: dev (vercel dev -L), lint, test (runs both stacks)
